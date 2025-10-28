@@ -1,0 +1,49 @@
+@import "tailwindcss";
+ 
+section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ 
+.image, .formulario{
+  width: 50vw;
+  height: 100dvh;
+}
+ 
+.image{
+  background-size: cover;
+}
+.logo{
+    width: 200px;
+
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ form{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+ }
+ input{
+    border: 6px;
+    width: 300px;
+    padding:10px;
+ }
+button{
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  border-color: black;
+  padding: 3px;
+}
+.logoTexto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
